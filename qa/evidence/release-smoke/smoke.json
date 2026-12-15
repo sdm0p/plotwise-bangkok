@@ -1,0 +1,12 @@
+{
+  "url": "http://127.0.0.1:4187",
+  "checks": [
+    "first load and cached context",
+    "hard refresh with cache disabled",
+    "first and second draft points visible, crossing blocked, undo and cancel",
+    "detached garden and envelope, L-shaped both types",
+    "distinct concepts and individual checks",
+    "mobile layout and attribution"
+  ],
+  "errors": []
+}

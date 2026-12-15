@@ -1,0 +1,11 @@
+{
+  "generated": 500,
+  "valid": 400,
+  "rejected": 100,
+  "evaluated": 400,
+  "zero": 54,
+  "one": 6,
+  "two": 340,
+  "invalidCandidates": 0,
+  "exceptions": 0
+}

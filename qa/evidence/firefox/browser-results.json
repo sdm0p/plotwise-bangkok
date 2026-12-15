@@ -1,0 +1,92 @@
+{
+  "baseURL": "http://127.0.0.1:4173",
+  "engineName": "firefox",
+  "results": [
+    {
+      "name": "production initial load and cached context",
+      "status": "PASS"
+    },
+    {
+      "name": "concepts and envelope",
+      "status": "PASS"
+    },
+    {
+      "name": "rule highlights and verdict",
+      "status": "PASS"
+    },
+    {
+      "name": "presets and inputs update",
+      "status": "PASS"
+    },
+    {
+      "name": "compare and sources keyboard navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "draw invalid boundary and cancel",
+      "status": "PASS"
+    },
+    {
+      "name": "custom concave boundary and valid finish",
+      "status": "PASS"
+    },
+    {
+      "name": "vertex drag and rollback",
+      "status": "PASS"
+    },
+    {
+      "name": "small plot has honest unavailable concepts",
+      "status": "PASS"
+    },
+    {
+      "name": "viewport 1920x1080",
+      "status": "PASS"
+    },
+    {
+      "name": "viewport 1440x900",
+      "status": "PASS"
+    },
+    {
+      "name": "viewport 1366x768",
+      "status": "PASS"
+    },
+    {
+      "name": "viewport 1280x720",
+      "status": "PASS"
+    },
+    {
+      "name": "viewport 1024x768",
+      "status": "PASS"
+    },
+    {
+      "name": "viewport 768x1024",
+      "status": "PASS"
+    },
+    {
+      "name": "viewport 390x844",
+      "status": "PASS"
+    },
+    {
+      "name": "viewport 360x800",
+      "status": "PASS"
+    },
+    {
+      "name": "cached context failure fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "optional street map failure fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "WebGL unavailable fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "no unexpected browser errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "externalTileErrors": []
+}

@@ -1,0 +1,3618 @@
+[
+  {
+    "name": "Default collective",
+    "type": "collective",
+    "area": 428.9999999679567,
+    "calculationMs": 144.75400000000002,
+    "candidates": [
+      {
+        "id": "garden",
+        "footprint": 196.0000000121654,
+        "floors": 3,
+        "total": 588.0000000364962,
+        "height": 9.600000000000001,
+        "far": 1.3706293708168198,
+        "uncovered": 232.99999995579128,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.3706293708168198,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 1.9999999999527012,
+            "required": 2,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 3.0 m / 3.0 m; edge 3: 3.0 m / 3.0 m; edge 4: 3.0 m / 3.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 9.600000000000001,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 588.0000000364962,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "connected-front-open-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not allocated",
+            "required": 6,
+            "unit": "m minimum width if applicable"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.3962585033015805,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 232.99999995579128,
+            "required": 128.699999990387,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 116.49999997789564,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      },
+      {
+        "id": "stepped",
+        "footprint": 196.0000000121654,
+        "floors": 5,
+        "total": 603.1999998749379,
+        "height": 16,
+        "far": 1.406060605874109,
+        "uncovered": 232.99999995579128,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.406060605874109,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 1.9999999999527012,
+            "required": 2,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 3.0 m / 3.0 m; edge 3: 3.0 m / 3.0 m; edge 4: 3.0 m / 3.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 16,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 603.1999998749379,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "connected-front-open-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not allocated",
+            "required": 12,
+            "unit": "m minimum width if applicable"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.38627320955586775,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 232.99999995579128,
+            "required": 128.699999990387,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 116.49999997789564,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      }
+    ],
+    "frontageIssue": null
+  },
+  {
+    "name": "Default detached",
+    "type": "house",
+    "area": 428.9999999679567,
+    "calculationMs": 93.46780000000001,
+    "candidates": [
+      {
+        "id": "garden",
+        "footprint": 278.99999996859697,
+        "floors": 2,
+        "total": 557.9999999371939,
+        "height": 6.4,
+        "far": 1.300699300650053,
+        "uncovered": 149.99999999935972,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 2.1973391994833946e-9,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.300699300650053,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 2.0 m / 2.0 m; edge 3: 2.0 m / 2.0 m; edge 4: 2.0 m / 2.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 6.4,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "house",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.2688172043301847,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 149.99999999935972,
+            "required": 128.699999990387,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 74.99999999967986,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      },
+      {
+        "id": "stepped",
+        "footprint": 196.0000000121654,
+        "floors": 4,
+        "total": 552.1599999303871,
+        "height": 12.8,
+        "far": 1.2870862470201156,
+        "uncovered": 232.99999995579128,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.2870862470201156,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 1.9999999999527012,
+            "required": 2,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 3.0 m / 3.0 m; edge 3: 3.0 m / 3.0 m; edge 4: 3.0 m / 3.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 12.8,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "house",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "connected-front-open-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not allocated",
+            "required": 12,
+            "unit": "m minimum width if applicable"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.4219791364553145,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 232.99999995579128,
+            "required": 128.699999990387,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 116.49999997789564,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      }
+    ],
+    "frontageIssue": null
+  },
+  {
+    "name": "L collective",
+    "type": "collective",
+    "area": 366.66666669350525,
+    "calculationMs": 270.7267999999999,
+    "candidates": [
+      {
+        "id": "garden",
+        "footprint": 124.01188578522124,
+        "floors": 3,
+        "total": 372.0356573556637,
+        "height": 9.600000000000001,
+        "far": 1.014642701804815,
+        "uncovered": 242.654780908284,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.014642701804815,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 1.999999999841898,
+            "required": 2,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 3.0 m / 3.0 m; edge 3: 3.0 m / 3.0 m; edge 4: 3.0 m / 3.0 m; edge 5: 3.0 m / 3.0 m; edge 6: 3.0 m / 3.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 9.600000000000001,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 372.0356573556637,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "connected-front-open-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not allocated",
+            "required": 6,
+            "unit": "m minimum width if applicable"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.6522352793627725,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 242.654780908284,
+            "required": 110.00000000805157,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 121.327390454142,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      },
+      {
+        "id": "stepped",
+        "footprint": 202.2275048087322,
+        "floors": 2,
+        "total": 357.31198793156364,
+        "height": 6.4,
+        "far": 0.9744872397420267,
+        "uncovered": 164.43916188477306,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 1.8917489796876907e-10,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 0.9744872397420267,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 2.0 m / 2.0 m; edge 3: 2.0 m / 2.0 m; edge 4: 2.0 m / 2.0 m; edge 5: 2.0 m / 2.0 m; edge 6: 2.0 m / 2.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 6.4,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 357.31198793156364,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.46021171256159554,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 164.43916188477306,
+            "required": 110.00000000805157,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 82.21958094238653,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      }
+    ],
+    "frontageIssue": null
+  },
+  {
+    "name": "L detached",
+    "type": "house",
+    "area": 366.66666669350525,
+    "calculationMs": 105.04759999999999,
+    "candidates": [
+      {
+        "id": "garden",
+        "footprint": 202.2275048087322,
+        "floors": 2,
+        "total": 404.4550096174644,
+        "height": 6.4,
+        "far": 1.1030591170577995,
+        "uncovered": 164.43916188477306,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 1.8917489796876907e-10,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.1030591170577995,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 2.0 m / 2.0 m; edge 3: 2.0 m / 2.0 m; edge 4: 2.0 m / 2.0 m; edge 5: 2.0 m / 2.0 m; edge 6: 2.0 m / 2.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 6.4,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "house",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.4065697246284586,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 164.43916188477306,
+            "required": 110.00000000805157,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 82.21958094238653,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      },
+      {
+        "id": "stepped",
+        "footprint": 202.2275048087322,
+        "floors": 2,
+        "total": 357.31198793156364,
+        "height": 6.4,
+        "far": 0.9744872397420267,
+        "uncovered": 164.43916188477306,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 1.8917489796876907e-10,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 0.9744872397420267,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 2.0 m / 2.0 m; edge 3: 2.0 m / 2.0 m; edge 4: 2.0 m / 2.0 m; edge 5: 2.0 m / 2.0 m; edge 6: 2.0 m / 2.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 6.4,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "house",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.46021171256159554,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 164.43916188477306,
+            "required": 110.00000000805157,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 82.21958094238653,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      }
+    ],
+    "frontageIssue": null
+  },
+  {
+    "name": "Trapezoid",
+    "type": "collective",
+    "area": 467.50000000657747,
+    "calculationMs": 96.29180000000008,
+    "candidates": [
+      {
+        "id": "garden",
+        "footprint": 255.59907468217716,
+        "floors": 3,
+        "total": 766.7972240465315,
+        "height": 9.600000000000001,
+        "far": 1.640207965851857,
+        "uncovered": 211.9009253244003,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.640207965851857,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 1.999999999838832,
+            "required": 2,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 3.0 m / 3.0 m; edge 3: 3.0 m / 3.0 m; edge 4: 3.0 m / 3.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 9.600000000000001,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 766.7972240465315,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "connected-front-open-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not allocated",
+            "required": 6,
+            "unit": "m minimum width if applicable"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.2763454518081844,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 211.9009253244003,
+            "required": 140.25000000197323,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 105.95046266220015,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      },
+      {
+        "id": "stepped",
+        "footprint": 255.59907468217716,
+        "floors": 6,
+        "total": 1020.3195157316368,
+        "height": 19.200000000000003,
+        "far": 2.182501637897928,
+        "uncovered": 211.9009253244003,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 2.182501637897928,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 1.999999999838832,
+            "required": 2,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 3.0 m / 3.0 m; edge 3: 3.0 m / 3.0 m; edge 4: 3.0 m / 3.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 1.0040821507573128e-9,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 19.200000000000003,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 1020.3195157316368,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "connected-front-open-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not allocated",
+            "required": 12,
+            "unit": "m minimum width if applicable"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.20768094901375408,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 211.9009253244003,
+            "required": 140.25000000197323,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 105.95046266220015,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      }
+    ],
+    "frontageIssue": null
+  },
+  {
+    "name": "Custom concave",
+    "type": "collective",
+    "area": 359.99999997066334,
+    "calculationMs": 166.5021999999999,
+    "candidates": [
+      {
+        "id": "garden",
+        "footprint": 122.01188578081201,
+        "floors": 3,
+        "total": 366.035657342436,
+        "height": 9.600000000000001,
+        "far": 1.016765714922957,
+        "uncovered": 237.98811418985133,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.016765714922957,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 1.9999999997671694,
+            "required": 2,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 3.0 m / 3.0 m; edge 3: 3.0 m / 3.0 m; edge 4: 3.0 m / 3.0 m; edge 5: 3.0 m / 3.0 m; edge 6: 3.0 m / 3.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 9.600000000000001,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 366.035657342436,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "connected-front-open-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not allocated",
+            "required": 6,
+            "unit": "m minimum width if applicable"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.650177405987546,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 237.98811418985133,
+            "required": 107.999999991199,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 118.99405709492567,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      },
+      {
+        "id": "stepped",
+        "footprint": 228.8941714304092,
+        "floors": 2,
+        "total": 407.04532116590417,
+        "height": 6.4,
+        "far": 1.1306814477752072,
+        "uncovered": 131.10582854025415,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 3.0122464522719383e-9,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 1.1306814477752072,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 2.0 m / 2.0 m; edge 3: 2.0 m / 2.0 m; edge 4: 2.0 m / 2.0 m; edge 5: 2.0 m / 2.0 m; edge 6: 2.0 m / 2.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 6.4,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 407.04532116590417,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.32209147660689563,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 131.10582854025415,
+            "required": 107.999999991199,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 65.55291427012708,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      }
+    ],
+    "frontageIssue": null
+  },
+  {
+    "name": "Narrow 8x17",
+    "type": "collective",
+    "area": 135.99999998728163,
+    "calculationMs": 18.993199999999888,
+    "candidates": [
+      {
+        "id": "garden",
+        "footprint": 59.99999998899875,
+        "floors": 2,
+        "total": 119.9999999779975,
+        "height": 6.4,
+        "far": 0.882352941097203,
+        "uncovered": 75.99999999828287,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 4.511093720793724e-10,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 0.882352941097203,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 2.0 m / 2.0 m; edge 3: 2.0 m / 2.0 m; edge 4: 2.0 m / 2.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 6.4,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 119.9999999779975,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.6333333334351482,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 75.99999999828287,
+            "required": 40.79999999618449,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 37.99999999914144,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      },
+      {
+        "id": "stepped",
+        "footprint": 59.99999998899875,
+        "floors": 2,
+        "total": 98.63999998105282,
+        "height": 6.4,
+        "far": 0.725294117575569,
+        "uncovered": 75.99999999828287,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 4.511093720793724e-10,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 0.725294117575569,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 2.0 m / 2.0 m; edge 3: 2.0 m / 2.0 m; edge 4: 2.0 m / 2.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 6.4,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 98.63999998105282,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 0.7704785078353737,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 75.99999999828287,
+            "required": 40.79999999618449,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 37.99999999914144,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      }
+    ],
+    "frontageIssue": null
+  },
+  {
+    "name": "Large 180x180",
+    "type": "collective",
+    "area": 32399.999999790452,
+    "calculationMs": 122.79430000000002,
+    "candidates": [
+      {
+        "id": "garden",
+        "footprint": 3333.300818424701,
+        "floors": 3,
+        "total": 9999.902455274103,
+        "height": 9.600000000000001,
+        "far": 0.3086389646709499,
+        "uncovered": 29066.69918136575,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 0.3086389646709499,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 60.38154481739247,
+            "required": 2,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 61.4 m / 3.0 m; edge 3: 61.4 m / 3.0 m; edge 4: 61.4 m / 3.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 9.600000000000001,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 9999.902455274103,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "connected-front-open-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not allocated",
+            "required": 6,
+            "unit": "m minimum width if applicable"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 2.9066982714451903,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 29066.69918136575,
+            "required": 9719.999999937136,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 14533.349590682876,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      },
+      {
+        "id": "stepped",
+        "footprint": 4999.978600388204,
+        "floors": 2,
+        "total": 9831.674966633116,
+        "height": 6.4,
+        "far": 0.30344675823137973,
+        "uncovered": 27400.02139940225,
+        "checks": [
+          {
+            "id": "geometry-validity",
+            "status": "PASS",
+            "actual": "valid",
+            "required": "valid",
+            "unit": "geometry"
+          },
+          {
+            "id": "connected-floor-plates",
+            "status": "PASS",
+            "actual": "connected",
+            "required": "one connected plate per floor",
+            "unit": "geometry"
+          },
+          {
+            "id": "metric-reconciliation",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "footprint, FAR and OSR match measured geometry",
+            "unit": "metrics"
+          },
+          {
+            "id": "setback-requirements",
+            "status": "PASS",
+            "actual": "consistent",
+            "required": "requirements derived from actual height and floor count",
+            "unit": "setbacks"
+          },
+          {
+            "id": "plot-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside parcel"
+          },
+          {
+            "id": "far",
+            "status": "PASS",
+            "actual": 0.30344675823137973,
+            "required": 4,
+            "unit": "FAR"
+          },
+          {
+            "id": "floor-area-sum",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² difference"
+          },
+          {
+            "id": "floor-containment",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside floor below"
+          },
+          {
+            "id": "frontage-geometry",
+            "status": "PASS",
+            "actual": "supporting edge",
+            "required": "supporting edge",
+            "unit": "frontage"
+          },
+          {
+            "id": "height-reconciliation",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m difference"
+          },
+          {
+            "id": "road-setback",
+            "status": "PASS",
+            "actual": 53.141201234584116,
+            "required": 0,
+            "unit": "m minimum clearance"
+          },
+          {
+            "id": "setbacks",
+            "status": "PASS",
+            "actual": "edge 2: 55.1 m / 2.0 m; edge 3: 55.1 m / 2.0 m; edge 4: 55.1 m / 2.0 m",
+            "required": "actual clearance ≥ required on each non-frontage edge",
+            "unit": "minimum clearance / required setback (m)"
+          },
+          {
+            "id": "road-height-plane",
+            "status": "PASS",
+            "actual": 0,
+            "required": 0,
+            "unit": "m² outside height plane"
+          },
+          {
+            "id": "building-scope-height",
+            "status": "PASS",
+            "actual": 6.4,
+            "required": 22,
+            "unit": "m maximum prototype scope"
+          },
+          {
+            "id": "building-use",
+            "status": "REQUIRES REVIEW",
+            "actual": "collective",
+            "required": "confirm permitted use and classification",
+            "unit": "building type"
+          },
+          {
+            "id": "collective-use-threshold",
+            "status": "PASS",
+            "actual": 9831.674966633116,
+            "required": 10000,
+            "unit": "m² counted floor area"
+          },
+          {
+            "id": "local-road-line",
+            "status": "REQUIRES REVIEW",
+            "actual": "legal road classification unverified",
+            "required": "review Bangkok Section 50",
+            "unit": "road line"
+          },
+          {
+            "id": "public-way-frontage",
+            "status": "REQUIRES REVIEW",
+            "actual": "public-way status unverified",
+            "required": "review Bangkok Section 53 if applicable",
+            "unit": "frontage"
+          },
+          {
+            "id": "fire-escape",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "review Section 27 triggers and egress",
+            "unit": "fire safety"
+          },
+          {
+            "id": "fire-access",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm fire vehicle access",
+            "unit": "access"
+          },
+          {
+            "id": "parking",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": "confirm parking triggers and layout",
+            "unit": "parking"
+          },
+          {
+            "id": "aviation",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm site-specific controls",
+            "unit": "height review"
+          },
+          {
+            "id": "special-controls",
+            "status": "REQUIRES REVIEW",
+            "actual": "not verified",
+            "required": "confirm easements and overlays",
+            "unit": "site review"
+          },
+          {
+            "id": "water-setback",
+            "status": "REQUIRES REVIEW",
+            "actual": "boundary class unverified",
+            "required": "review Section 42 if adjacent to public water",
+            "unit": "site review"
+          },
+          {
+            "id": "zoning",
+            "status": "REQUIRES REVIEW",
+            "actual": "Y.5 user supplied",
+            "required": "confirm official zoning",
+            "unit": "site review"
+          },
+          {
+            "id": "road-alignment",
+            "status": "REQUIRES REVIEW",
+            "actual": "user-selected edge",
+            "required": "confirm public road and legal boundary",
+            "unit": "site review"
+          },
+          {
+            "id": "collective-unit-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "unit plans absent",
+            "required": 20,
+            "unit": "m² per unit minimum"
+          },
+          {
+            "id": "y5-osr",
+            "status": "REQUIRES REVIEW",
+            "actual": 2.786912859954468,
+            "required": 0.075,
+            "unit": "OSR ratio"
+          },
+          {
+            "id": "residential-open-space",
+            "status": "REQUIRES REVIEW",
+            "actual": 27400.02139940225,
+            "required": 9719.999999937136,
+            "unit": "m²"
+          },
+          {
+            "id": "permeable-area",
+            "status": "REQUIRES REVIEW",
+            "actual": "not modeled",
+            "required": 13700.010699701124,
+            "unit": "m² if all uncovered area qualifies"
+          }
+        ]
+      }
+    ],
+    "frontageIssue": null
+  },
+  {
+    "name": "Infeasible 5x10",
+    "type": "collective",
+    "area": 50.00000001107401,
+    "calculationMs": 2.045799999999872,
+    "candidates": [],
+    "frontageIssue": null
+  }
+]

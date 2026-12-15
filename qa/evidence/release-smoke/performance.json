@@ -1,0 +1,29 @@
+{
+  "machine": {
+    "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+    "logicalCpus": 16,
+    "ramGiB": 16,
+    "os": "win32",
+    "release": "10.0.26300"
+  },
+  "browser": "158.0.8127.108",
+  "viewport": "1440x900",
+  "cachedContextMs": 717.7955000000001,
+  "interactionMs": [
+    319.75340000000006,
+    62.90190000000007,
+    47.50720000000001,
+    50.63589999999999,
+    40.19049999999993,
+    48.80660000000012,
+    34.29209999999989,
+    49.983999999999924,
+    40.0021999999999,
+    49.63050000000021,
+    33.47180000000026,
+    43.34870000000001
+  ],
+  "medianMs": 48.156900000000064,
+  "p95Ms": 319.75340000000006,
+  "method": "Headless Chromium, local production preview, 12 alternating building-type selections through two animation frames. Includes Playwright overhead."
+}

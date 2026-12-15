@@ -1,0 +1,22 @@
+{
+  "viewport": "1440x900",
+  "browser": "158.0.8127.108",
+  "cachedContextMs": 659.1002000000001,
+  "interactionMs": [
+    274.2611999999999,
+    59.76570000000015,
+    34.94309999999996,
+    50.70440000000008,
+    39.43920000000003,
+    42.725000000000136,
+    34.20820000000003,
+    47.896799999999985,
+    34.74070000000006,
+    42.09750000000008,
+    34.23000000000002,
+    42.750099999999975
+  ],
+  "interactionMedianMs": 42.41125000000011,
+  "interactionP95Ms": 274.2611999999999,
+  "method": "Headless local preview. Interaction time includes Playwright selection and two animation frames. Hardware and concurrent load affect results."
+}

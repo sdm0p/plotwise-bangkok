@@ -1,0 +1,8321 @@
+{
+  "counts": {
+    "generated": 500,
+    "valid": 400,
+    "rejected": 100,
+    "exceptions": 0
+  },
+  "records": [
+    {
+      "index": 21,
+      "seed": 1660213404,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -15.386460695717137,
+          13.301175539614896
+        ],
+        [
+          -59.58341089279172,
+          -37.82472946423295
+        ],
+        [
+          -54.96747268407657,
+          -41.81508212611742
+        ],
+        [
+          -24.029607546124367,
+          -6.026948623423925
+        ],
+        [
+          -17.875023267837513,
+          -11.347418839269883
+        ],
+        [
+          -48.81288840578972,
+          -47.135552341963376
+        ],
+        [
+          -44.19695019707458,
+          -51.12590500384785
+        ]
+      ],
+      "road": 4,
+      "height": 2.8,
+      "frontage": 5,
+      "type": "house",
+      "area": 989.6530469134377,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 510.636122933538,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 510.636122933538,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 208.11960344603722,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 208.11960344603722,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 208.11960344603722,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 208.11960344603722,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 208.11960344603722,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "seed": 2430500201,
+      "ring": [
+        [
+          7.455474531055452,
+          -16.966202217670556
+        ],
+        [
+          -15.618225263392642,
+          -27.1055002731635
+        ],
+        [
+          -20.464283708578684,
+          -16.077468831677642
+        ],
+        [
+          -55.074833400250824,
+          -31.286415914917058
+        ],
+        [
+          -57.68424948612023,
+          -25.348245138732363
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 8,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 712.2761609458248,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 471.51402783374215,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 471.51402783374215,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 294.3456873021496,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 294.3456873021496,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 294.3456873021496,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "seed": 935711512,
+      "ring": [
+        [
+          -176.34274466749903,
+          36.10036569251393
+        ],
+        [
+          -161.90259839049347,
+          106.63746355951355
+        ],
+        [
+          -47.279814356619084,
+          83.1722258593795
+        ],
+        [
+          -25.619594941110726,
+          188.9778726598789
+        ],
+        [
+          36.10036569251393,
+          176.34274466749903
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 24,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 19764.00000010116,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 18549.78834306552,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 18549.78834306552,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 17745.504822327268,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 17745.504822327268,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 17745.504822327268,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "seed": 2617754593,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -30.69778762110266,
+          -25.23129263411978
+        ],
+        [
+          -19.357256336816583,
+          -39.02881089542028
+        ],
+        [
+          -0.9385837641549877,
+          -23.890035314948413
+        ],
+        [
+          20.12240290666201,
+          -49.51399780022078
+        ],
+        [
+          32.401517955103074,
+          -39.42148074657287
+        ]
+      ],
+      "road": 30,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 1236.8874992045821,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 949.9536569361808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 949.9536569361808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 758.9719466884344,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 758.9719466884344,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 758.9719466884344,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 758.9719466884344,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 758.9719466884344,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "seed": 1957183725,
+      "ring": [
+        [
+          -17.441248404709192,
+          -61.02275998985038
+        ],
+        [
+          -27.56370186838729,
+          -58.12960626565824
+        ],
+        [
+          -15.354827985090854,
+          -15.413674272762972
+        ],
+        [
+          -28.85143260332832,
+          -11.55613597384012
+        ],
+        [
+          -41.060306486624754,
+          -54.27206796673539
+        ],
+        [
+          -51.18275995030285,
+          -51.378914242543246
+        ],
+        [
+          -33.74151154559366,
+          9.643845747307129
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 20,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1603.5846262931445,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1071.2938564208089,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1071.2938564208089,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 796.7189757597735,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 796.7189757597735,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 796.7189757597735,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "seed": 215745103,
+      "ring": [
+        [
+          -6.77892907590748,
+          20.760347193748736
+        ],
+        [
+          6.881652759376846,
+          25.220971793750948
+        ],
+        [
+          11.287956658716707,
+          11.726746117814269
+        ],
+        [
+          31.778829411643194,
+          18.417683017817588
+        ],
+        [
+          34.15145458821081,
+          11.15156150000553
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 6,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 478.60093634036457,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 300.4400491220149,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 300.4400491220149,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 170.02213439126353,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 170.02213439126353,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 170.02213439126353,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "seed": 2407032036,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -53.250922126927115,
+          -21.25045246768831
+        ],
+        [
+          -47.36764280885245,
+          -35.99319967714739
+        ],
+        [
+          -15.417089532696188,
+          -23.2429281965344
+        ],
+        [
+          -4.490999370557532,
+          -50.62231587124412
+        ],
+        [
+          16.809369480213316,
+          -42.122134884168794
+        ]
+      ],
+      "road": 8,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 1586.1520313514484,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1244.1513083477912,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1244.1513083477912,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1033.015292978096,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1033.015292978096,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1033.015292978096,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1033.015292978096,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1033.015292978096,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "seed": 4210040576,
+      "ring": [
+        [
+          9.509399654118765,
+          76.14582556175895
+        ],
+        [
+          30.471252652194657,
+          73.528024307665
+        ],
+        [
+          23.81467289431152,
+          20.225946414433743
+        ],
+        [
+          51.763810225079375,
+          16.735544742308484
+        ],
+        [
+          58.42038998296251,
+          70.03762263553975
+        ],
+        [
+          79.3822429810384,
+          67.41982138144581
+        ],
+        [
+          69.87284332691964,
+          -8.726004180313145
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 4,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 3890.5231683285747,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 3130.5925419180276,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 3130.5925419180276,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2682.80494769066,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2682.80494769066,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2682.80494769066,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "seed": 398787049,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          42.709958910494116,
+          28.189785497622186
+        ],
+        [
+          32.92979029919176,
+          43.00758535500889
+        ],
+        [
+          20.116802626043523,
+          34.550649705722236
+        ],
+        [
+          26.96292065395517,
+          24.17818980555154
+        ],
+        [
+          9.878937089757526,
+          12.902275606502666
+        ],
+        [
+          3.0328190618458777,
+          23.274735506673363
+        ],
+        [
+          -9.780168611302356,
+          14.817799857386708
+        ]
+      ],
+      "road": 6,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 654.1693044484127,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 364.28100413151697,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 364.28100413151697,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 221.51574038920808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 221.51574038920808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 221.51574038920808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 221.51574038920808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 221.51574038920808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "seed": 2759339848,
+      "ring": [
+        [
+          55.57700560922573,
+          -44.549161950583304
+        ],
+        [
+          45.518752875796935,
+          -57.09726710247972
+        ],
+        [
+          9.39369922980021,
+          -28.140311834600567
+        ],
+        [
+          -5.693679870342979,
+          -46.962469562445186
+        ],
+        [
+          -25.145631833571983,
+          -31.37026287974103
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 20,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1746.8460815896833,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1359.1499250176566,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1359.1499250176566,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1135.878838686418,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1135.878838686418,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1135.878838686418,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "seed": 4045491153,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          12.090563937973176,
+          -4.6195607314799325
+        ],
+        [
+          21.172998816116344,
+          19.15147854902067
+        ],
+        [
+          13.91866045333244,
+          21.92321498790863
+        ],
+        [
+          30.78603951274118,
+          66.0694307945526
+        ],
+        [
+          25.94981393755191,
+          67.91725508714458
+        ]
+      ],
+      "road": 24,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 574.0311404519161,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 335.7414534662821,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 335.7414534662821,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 143.15631528182712,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 143.15631528182712,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 143.15631528182712,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 143.15631528182712,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 143.15631528182712,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "seed": 4251514675,
+      "ring": [
+        [
+          1.6478402083321324,
+          25.887707138849795
+        ],
+        [
+          10.280301893858677,
+          25.338221725328957
+        ],
+        [
+          9.126813748026185,
+          7.216826728134102
+        ],
+        [
+          20.636762662061575,
+          6.484179510106318
+        ],
+        [
+          21.79025080789407,
+          24.605574507301174
+        ],
+        [
+          30.42271249342061,
+          24.056089093780336
+        ],
+        [
+          28.77487228508848,
+          -1.8316180450694577
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 10,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 538.5122499527788,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 281.4303150353953,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 281.4303150353953,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 155.89284643283463,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 155.89284643283463,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 155.89284643283463,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "seed": 3289896344,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          1.1409835603277305,
+          -11.319373080682357
+        ],
+        [
+          79.34244037932787,
+          -3.436730112015468
+        ],
+        [
+          79.00014531122956,
+          -0.04091818781076029
+        ],
+        [
+          24.25912553792945,
+          -5.558768265877584
+        ],
+        [
+          23.80273211379836,
+          -1.0310190336046405
+        ],
+        [
+          78.54375188709847,
+          4.486831044462182
+        ],
+        [
+          78.20145681900014,
+          7.8826429686668895
+        ]
+      ],
+      "road": 20,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 643.8135104597022,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 217.34589112204412,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 217.34589112204412,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 94.54176765548618,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 94.54176765548618,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 94.54176765548618,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 94.54176765548618,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 94.54176765548618,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 141,
+      "seed": 204063968,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          43.516289870049725,
+          13.391053727155814
+        ],
+        [
+          39.21389977292548,
+          27.37233245362504
+        ],
+        [
+          13.104125850895645,
+          19.337700217331555
+        ],
+        [
+          5.113972813379187,
+          45.30293213791727
+        ],
+        [
+          -12.292543134640704,
+          39.94651064705494
+        ]
+      ],
+      "road": 6,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 1160.7897656790083,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 875.6110370929018,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 875.6110370929018,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 674.8506005235686,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 674.8506005235686,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 674.8506005235686,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 674.8506005235686,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 674.8506005235686,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 146,
+      "seed": 1857296444,
+      "ring": [
+        [
+          -33.27824151807716,
+          -73.62359940757159
+        ],
+        [
+          -37.52228162786589,
+          -71.7052716849062
+        ],
+        [
+          -14.227512565211875,
+          -20.16875209960608
+        ],
+        [
+          -19.886232711596847,
+          -17.61098180271889
+        ],
+        [
+          -43.18100177425086,
+          -69.14750138801901
+        ],
+        [
+          -47.42504188403959,
+          -67.22917366535361
+        ],
+        [
+          -14.146800365962427,
+          6.394425742217977
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 30,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 903.1201972809358,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 315.609556830801,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 315.609556830801,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 177.50510020460206,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 177.50510020460206,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 177.50510020460206,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 147,
+      "seed": 917334485,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          16.048489207139728,
+          68.91027032476838
+        ],
+        [
+          -49.48097452850827,
+          84.17140464560136
+        ],
+        [
+          -54.295521290650186,
+          63.49832354817084
+        ],
+        [
+          -8.424896675696585,
+          52.81552952358775
+        ],
+        [
+          -14.844292358552476,
+          25.251421393680403
+        ],
+        [
+          -60.71491697350608,
+          35.934215418263484
+        ],
+        [
+          -65.529463735648,
+          15.261134320832978
+        ]
+      ],
+      "road": 4,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 3427.611270915615,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2748.7508622854,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2748.7508622854,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2305.54255849374,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2305.54255849374,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2305.54255849374,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2305.54255849374,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2305.54255849374,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 149,
+      "seed": 3476505459,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          17.409367038594233,
+          -44.429582961477166
+        ],
+        [
+          77.01366359338286,
+          -21.074129080686717
+        ],
+        [
+          71.79085348180459,
+          -7.745254192243564
+        ],
+        [
+          30.06784589345255,
+          -24.09407190879688
+        ],
+        [
+          23.104099078014855,
+          -6.322238724206016
+        ],
+        [
+          64.8271066663669,
+          10.0265789923473
+        ],
+        [
+          59.604296554788625,
+          23.35545388079045
+        ]
+      ],
+      "road": 8,
+      "height": 4,
+      "frontage": 5,
+      "type": "house",
+      "area": 2199.4543493891324,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1673.5714159999407,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1673.5714159999407,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1340.4993800148368,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1340.4993800148368,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1340.4993800148368,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 161,
+      "seed": 2119773294,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -10.888482020448107,
+          0.4416389886540257
+        ],
+        [
+          -5.167631643831286,
+          -19.84885887566968
+        ]
+      ],
+      "road": 4,
+      "height": 4,
+      "frontage": 2,
+      "type": "house",
+      "area": 109.20308531553746,
+      "count": 1,
+      "ids": [
+        "garden"
+      ],
+      "reason": "stepped-plate-below-30m2",
+      "issue": null,
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            1
+          ],
+          "hasBase": true,
+          "baseArea": 41.068648518106784,
+          "firstArea": 41.068648518106784,
+          "secondSteppedArea": 24.025783067823795
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            1
+          ],
+          "hasBase": true,
+          "baseArea": 41.068648518106784,
+          "firstArea": 41.068648518106784,
+          "secondSteppedArea": 24.025783067823795
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            4
+          ],
+          "hasBase": true,
+          "baseArea": 3.7415333813623874,
+          "firstArea": 3.7415333813623874,
+          "secondSteppedArea": 0.18269817809778033
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            4
+          ],
+          "hasBase": true,
+          "baseArea": 3.7415333813623874,
+          "firstArea": 3.7415333813623874,
+          "secondSteppedArea": 0.18269817809778033
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            4
+          ],
+          "hasBase": true,
+          "baseArea": 3.7415333813623874,
+          "firstArea": 3.7415333813623874,
+          "secondSteppedArea": 0.18269817809778033
+        }
+      ]
+    },
+    {
+      "index": 171,
+      "seed": 1786157990,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -46.54781674606836,
+          27.18505636049669
+        ],
+        [
+          -79.43294870939482,
+          -29.122757609075958
+        ],
+        [
+          -65.46860368557432,
+          -37.278274517224965
+        ],
+        [
+          -42.44901131124579,
+          2.137195261475892
+        ],
+        [
+          -23.829884612818443,
+          -8.736827282722786
+        ],
+        [
+          -46.84947698714697,
+          -48.15229706142364
+        ],
+        [
+          -32.885131963326465,
+          -56.30781396957265
+        ]
+      ],
+      "road": 10,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 2530.7927797343436,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1973.7363010211993,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1973.7363010211993,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1663.5018983177433,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1663.5018983177433,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1663.5018983177433,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1663.5018983177433,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1663.5018983177433,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 172,
+      "seed": 1195379335,
+      "ring": [
+        [
+          -26.19305666515117,
+          -4.710769108873515
+        ],
+        [
+          -26.911066324140187,
+          -0.7184554867519473
+        ],
+        [
+          -8.57592665853437,
+          2.579082889459513
+        ],
+        [
+          -9.533272870519726,
+          7.902167718954935
+        ],
+        [
+          -27.868412536125543,
+          4.604629342743475
+        ],
+        [
+          -28.58642219511456,
+          8.596942964865043
+        ],
+        [
+          -2.393365529963393,
+          13.307712073738559
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 20,
+      "height": 3.2,
+      "frontage": 4,
+      "type": "collective",
+      "area": 259.08785917133355,
+      "count": 1,
+      "ids": [
+        "garden"
+      ],
+      "reason": "stepped-plate-below-30m2",
+      "issue": null,
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 41.933635179084376,
+          "firstArea": 41.933635179084376,
+          "secondSteppedArea": 23.627483341886546
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 41.933635179084376,
+          "firstArea": 41.933635179084376,
+          "secondSteppedArea": 23.627483341886546
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 15.091069196700118,
+          "firstArea": 15.091069196700118,
+          "secondSteppedArea": 4.983186605742958
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 15.091069196700118,
+          "firstArea": 15.091069196700118,
+          "secondSteppedArea": 4.983186605742958
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 15.091069196700118,
+          "firstArea": 15.091069196700118,
+          "secondSteppedArea": 4.983186605742958
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 15.091069196700118,
+          "firstArea": 15.091069196700118,
+          "secondSteppedArea": 4.983186605742958
+        }
+      ]
+    },
+    {
+      "index": 173,
+      "seed": 335240572,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          29.0349586015395,
+          15.502924604442908
+        ],
+        [
+          -2.280993994897514,
+          74.15362506290624
+        ],
+        [
+          -10.991481575359366,
+          69.50274768157337
+        ],
+        [
+          10.929685242146546,
+          28.447257360649033
+        ],
+        [
+          -0.6842981984692535,
+          22.24608751887187
+        ],
+        [
+          -22.605465015975163,
+          63.30157783979621
+        ],
+        [
+          -31.315952596437015,
+          58.650700458463334
+        ]
+      ],
+      "road": 24,
+      "height": 4,
+      "frontage": 5,
+      "type": "house",
+      "area": 1575.65484846849,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1095.646308467156,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1095.646308467156,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 782.0524130876511,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 782.0524130876511,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 782.0524130876511,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 188,
+      "seed": 366117806,
+      "ring": [
+        [
+          -11.558803397200036,
+          25.412062684500007
+        ],
+        [
+          6.512276921377395,
+          3.8648071968623987
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 30,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 105.08146793612832,
+      "count": 1,
+      "ids": [
+        "garden"
+      ],
+      "reason": "stepped-plate-below-30m2",
+      "issue": null,
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0
+          ],
+          "hasBase": true,
+          "baseArea": 45.8169655222373,
+          "firstArea": 45.8169655222373,
+          "secondSteppedArea": 24.080344428977696
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0
+          ],
+          "hasBase": true,
+          "baseArea": 45.8169655222373,
+          "firstArea": 45.8169655222373,
+          "secondSteppedArea": 24.080344428977696
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 5.310135548046674,
+          "firstArea": 5.310135548046674,
+          "secondSteppedArea": 0.19600350947439438
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 5.310135548046674,
+          "firstArea": 5.310135548046674,
+          "secondSteppedArea": 0.19600350947439438
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 5.310135548046674,
+          "firstArea": 5.310135548046674,
+          "secondSteppedArea": 0.19600350947439438
+        }
+      ]
+    },
+    {
+      "index": 194,
+      "seed": 4014360539,
+      "ring": [
+        [
+          22.312036823627917,
+          51.264771250434165
+        ],
+        [
+          42.91901663182202,
+          42.29596711673212
+        ],
+        [
+          28.416192696463867,
+          8.973865803949913
+        ],
+        [
+          59.326662408755006,
+          -4.479340396603153
+        ],
+        [
+          51.517449520485236,
+          -22.42201033425511
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 24,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1916.1997009921251,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1545.0299197728382,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1545.0299197728382,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1310.844910726286,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1310.844910726286,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1310.844910726286,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 197,
+      "seed": 150442441,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          24.208432849636985,
+          5.415635561801696
+        ],
+        [
+          18.482911185262257,
+          31.009290297137216
+        ],
+        [
+          11.220381330371161,
+          29.384599628596707
+        ],
+        [
+          15.22824649543347,
+          11.469041313861842
+        ],
+        [
+          5.544873355578677,
+          9.302787089141164
+        ],
+        [
+          1.5370081905163664,
+          27.21834540387603
+        ],
+        [
+          -5.725521664374729,
+          25.59365473533552
+        ]
+      ],
+      "road": 6,
+      "height": 4,
+      "frontage": 5,
+      "type": "house",
+      "area": 468.4245197322598,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 238.25802496731922,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 238.25802496731922,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 92.09962966272724,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 92.09962966272724,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 92.09962966272724,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 199,
+      "seed": 2699455175,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -9.885852294820829,
+          -10.33256936327593
+        ],
+        [
+          4.595246919828657,
+          -24.187594465888225
+        ],
+        [
+          7.561002608274907,
+          -21.087823656905442
+        ],
+        [
+          -2.5757668419797337,
+          -11.389306085076838
+        ],
+        [
+          1.3785740759485972,
+          -7.256278339766466
+        ],
+        [
+          11.515343526203239,
+          -16.95479591159507
+        ],
+        [
+          14.481099214649486,
+          -13.855025102612293
+        ]
+      ],
+      "road": 10,
+      "height": 3.2,
+      "frontage": 7,
+      "type": "house",
+      "area": 206.3488995652442,
+      "count": 1,
+      "ids": [
+        "garden"
+      ],
+      "reason": "stepped-plate-below-30m2",
+      "issue": null,
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "hasBase": true,
+          "baseArea": 62.73748624204018,
+          "firstArea": 62.73748624204018,
+          "secondSteppedArea": 26.18261967046419
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "hasBase": true,
+          "baseArea": 62.73748624204018,
+          "firstArea": 62.73748624204018,
+          "secondSteppedArea": 26.18261967046419
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            1
+          ],
+          "hasBase": true,
+          "baseArea": 6.3558412103157025,
+          "firstArea": 6.3558412103157025,
+          "secondSteppedArea": 0.001165507703262847
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            1
+          ],
+          "hasBase": true,
+          "baseArea": 6.3558412103157025,
+          "firstArea": 6.3558412103157025,
+          "secondSteppedArea": 0.001165507703262847
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            1
+          ],
+          "hasBase": true,
+          "baseArea": 6.3558412103157025,
+          "firstArea": 6.3558412103157025,
+          "secondSteppedArea": 0.001165507703262847
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            1
+          ],
+          "hasBase": true,
+          "baseArea": 6.3558412103157025,
+          "firstArea": 6.3558412103157025,
+          "secondSteppedArea": 0.001165507703262847
+        }
+      ]
+    },
+    {
+      "index": 218,
+      "seed": 1405331588,
+      "ring": [
+        [
+          -31.39708908229179,
+          -16.549278487512694
+        ],
+        [
+          -44.21389640971144,
+          7.76661188276568
+        ],
+        [
+          -23.80578850622178,
+          18.52364289964893
+        ],
+        [
+          -43.03099949735126,
+          54.99747845506649
+        ],
+        [
+          -32.04201831854913,
+          60.78972592569593
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 6,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1487.7245621136753,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1163.1376504590808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1163.1376504590808,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 900.4822375870936,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 900.4822375870936,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 900.4822375870936,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 219,
+      "seed": 2162635709,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -65.73844904158953,
+          -1.4574118886886624
+        ],
+        [
+          -65.2975001494094,
+          -21.346982231504306
+        ],
+        [
+          -25.854430724455682,
+          -20.47253509829111
+        ],
+        [
+          -25.035525638978292,
+          -57.410308592091596
+        ],
+        [
+          1.2598539776575197,
+          -56.82734383661613
+        ]
+      ],
+      "road": 8,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 2279.922319647565,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1873.2207228018015,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1873.2207228018015,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1614.798532636276,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1614.798532636276,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1614.798532636276,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1614.798532636276,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1614.798532636276,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 221,
+      "seed": 4097761784,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          172.5611406222868,
+          -51.21184186431253
+        ],
+        [
+          223.77298248659935,
+          121.34929875797428
+        ],
+        [
+          172.0046402999133,
+          136.71285131726805
+        ],
+        [
+          136.15635099489452,
+          15.920052881667281
+        ],
+        [
+          67.1318947459798,
+          36.40478962739229
+        ],
+        [
+          102.98018405099859,
+          157.19758806299305
+        ],
+        [
+          51.21184186431253,
+          172.5611406222868
+        ]
+      ],
+      "road": 20,
+      "height": 4,
+      "frontage": 5,
+      "type": "house",
+      "area": 23327.999999739463,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 21646.682514069784,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 21646.682514069784,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20573.516707836097,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20573.516707836097,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20573.516707836097,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 242,
+      "seed": 2805789479,
+      "ring": [
+        [
+          27.180961698997294,
+          -18.90635053098366
+        ],
+        [
+          13.101910349342267,
+          -39.14728253243213
+        ],
+        [
+          -4.565714755005974,
+          -26.85815468729275
+        ],
+        [
+          -25.68429177948851,
+          -57.21955268946546
+        ],
+        [
+          -35.197628374137565,
+          -50.60233000362118
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 20,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1244.9360030661337,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 949.6938642699934,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 949.6938642699934,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 746.9273048596551,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 746.9273048596551,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 746.9273048596551,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 243,
+      "seed": 2296709788,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -54.976645255184025,
+          -12.196073031267748
+        ],
+        [
+          -52.31259572224814,
+          -24.20489798164037
+        ],
+        [
+          -19.326608569137726,
+          -16.88725416287972
+        ],
+        [
+          -14.379088007971085,
+          -39.189357642143165
+        ],
+        [
+          7.611570094102526,
+          -34.310928429636064
+        ]
+      ],
+      "road": 24,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 1207.269913363678,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 896.9137999885861,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 896.9137999885861,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 714.8694628039229,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 714.8694628039229,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 714.8694628039229,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 714.8694628039229,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 714.8694628039229,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 248,
+      "seed": 4102169400,
+      "ring": [
+        [
+          12.299142497117677,
+          42.44413765379679
+        ],
+        [
+          14.747306366394103,
+          41.73472716865215
+        ],
+        [
+          6.137906618411728,
+          12.023830810994397
+        ],
+        [
+          9.402125110780297,
+          11.077950164134881
+        ],
+        [
+          18.01152485876267,
+          40.788846521792635
+        ],
+        [
+          20.459688728039097,
+          40.079436036648
+        ],
+        [
+          8.160546230921419,
+          -2.36470161714879
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 10,
+      "height": 4,
+      "frontage": 0,
+      "type": "collective",
+      "area": 270.3248277221137,
+      "count": 1,
+      "ids": [
+        "garden"
+      ],
+      "reason": "stepped-plate-below-30m2",
+      "issue": null,
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 41.66202841593622,
+          "firstArea": 41.66202841593622,
+          "secondSteppedArea": 26.558114052182646
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 41.66202841593622,
+          "firstArea": 41.66202841593622,
+          "secondSteppedArea": 26.558114052182646
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            1,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 18.115463137706683,
+          "firstArea": 18.115463137706683,
+          "secondSteppedArea": 7.851486780571577
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            1,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 18.115463137706683,
+          "firstArea": 18.115463137706683,
+          "secondSteppedArea": 7.851486780571577
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            1,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 18.115463137706683,
+          "firstArea": 18.115463137706683,
+          "secondSteppedArea": 7.851486780571577
+        }
+      ]
+    },
+    {
+      "index": 266,
+      "seed": 242647986,
+      "ring": [
+        [
+          -25.328479749995235,
+          68.33056392247371
+        ],
+        [
+          -6.856968851176578,
+          75.17750419188759
+        ],
+        [
+          9.606542986320324,
+          30.76263764227968
+        ],
+        [
+          37.31380933454831,
+          41.0330480464005
+        ],
+        [
+          46.17877724704664,
+          17.117350673534702
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 4,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 2189.276799779909,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1744.0237873664737,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1744.0237873664737,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1460.8201509812789,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1460.8201509812789,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1460.8201509812789,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 267,
+      "seed": 430870915,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          8.384262998072202,
+          6.117313573013724
+        ],
+        [
+          1.9536352638518126,
+          14.93099845656284
+        ],
+        [
+          -3.076922534991509,
+          11.260610312754606
+        ],
+        [
+          -15.019516898543664,
+          27.628882239345828
+        ],
+        [
+          -18.373222097772544,
+          25.18195681014034
+        ]
+      ],
+      "road": 6,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 197.351414867735,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 81.4600140238108,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 81.4600140238108,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 21.607747855625348,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 21.607747855625348,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 21.607747855625348,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 21.607747855625348,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 21.607747855625348,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 274,
+      "seed": 1146466963,
+      "ring": [
+        [
+          -36.03938832967347,
+          -3.8487962182913877
+        ],
+        [
+          -38.054820942842596,
+          15.023327552017172
+        ],
+        [
+          -12.827249112071163,
+          17.71748490482114
+        ],
+        [
+          -15.514492596296659,
+          42.88031659856589
+        ],
+        [
+          -40.742064427068094,
+          40.186159245761914
+        ],
+        [
+          -42.75749704023721,
+          59.058283016070476
+        ],
+        [
+          -6.718108710563743,
+          62.907079234361866
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 6,
+      "height": 3.2,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1650.9522878142816,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1213.6202698304405,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1213.6202698304405,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 941.6952562884326,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 941.6952562884326,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 941.6952562884326,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 941.6952562884326,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 291,
+      "seed": 1729740298,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -11.82520096800988,
+          8.28466111556303
+        ],
+        [
+          -22.312796034513262,
+          -6.684921538764181
+        ],
+        [
+          -15.217675453707335,
+          -11.655718208101998
+        ],
+        [
+          -34.69463772007076,
+          -39.45637170899539
+        ],
+        [
+          -29.964557332866804,
+          -42.7702361552206
+        ]
+      ],
+      "road": 20,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 459.9478330093334,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 270.98188939390093,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 270.98188939390093,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 127.73779386455135,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 127.73779386455135,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 127.73779386455135,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 127.73779386455135,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 127.73779386455135,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 298,
+      "seed": 3192753436,
+      "ring": [
+        [
+          49.589137668604366,
+          -2.066694782848079
+        ],
+        [
+          49.00218081513137,
+          -16.150382637467757
+        ],
+        [
+          14.289784447108312,
+          -14.703696289474102
+        ],
+        [
+          13.507175309144314,
+          -33.48194676230034
+        ],
+        [
+          48.21957167716737,
+          -34.928633110293994
+        ],
+        [
+          47.632614823694375,
+          -49.01232096491368
+        ],
+        [
+          -1.9565228449099936,
+          -46.945626182065595
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 20,
+      "height": 3.2,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1679.0663917273341,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1202.787806207838,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1202.787806207838,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 946.7040262898299,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 946.7040262898299,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 946.7040262898299,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 946.7040262898299,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 299,
+      "seed": 4251922485,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          44.57318797154449,
+          -2.810535558711649
+        ],
+        [
+          46.30360936931597,
+          24.63277430932202
+        ],
+        [
+          32.93165297785262,
+          25.475934976935516
+        ],
+        [
+          31.720357999412585,
+          6.265618069311945
+        ],
+        [
+          13.891082810794792,
+          7.389832292796605
+        ],
+        [
+          15.102377789234827,
+          26.600149200420173
+        ],
+        [
+          1.7304213977714795,
+          27.44330986803367
+        ]
+      ],
+      "road": 24,
+      "height": 4,
+      "frontage": 3,
+      "type": "house",
+      "area": 884.2314385236969,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 567.7789394764623,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 567.7789394764623,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 390.5486910072432,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 390.5486910072432,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 390.5486910072432,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 319,
+      "seed": 1338526459,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -3.2678882725036256,
+          8.010116748008006
+        ],
+        [
+          -9.630111499701346,
+          5.414519789152191
+        ],
+        [
+          -7.669378536199171,
+          0.6084497403473881
+        ],
+        [
+          -19.4849359581378,
+          -4.21194461181341
+        ],
+        [
+          -18.17778064913635,
+          -7.4159913110166125
+        ]
+      ],
+      "road": 20,
+      "height": 3.2,
+      "frontage": 1,
+      "type": "house",
+      "area": 103.60287352351588,
+      "count": 0,
+      "ids": [],
+      "reason": "first-plate-below-30m2",
+      "issue": null,
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 19.401321254350478,
+          "firstArea": 19.401321254350478,
+          "secondSteppedArea": 9.16417578090477
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 19.401321254350478,
+          "firstArea": 19.401321254350478,
+          "secondSteppedArea": 9.16417578090477
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 3.195199643691012,
+          "firstArea": 3.195199643691012,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 3.195199643691012,
+          "firstArea": 3.195199643691012,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 3.195199643691012,
+          "firstArea": 3.195199643691012,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 3.195199643691012,
+          "firstArea": 3.195199643691012,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 322,
+      "seed": 3860403177,
+      "ring": [
+        [
+          26.95716474743711,
+          36.53076888541624
+        ],
+        [
+          42.05216639783329,
+          25.39170834089498
+        ],
+        [
+          23.182151074627313,
+          -0.17982987889638835
+        ],
+        [
+          43.30881994182222,
+          -15.031910604924734
+        ],
+        [
+          62.1788352650282,
+          10.539627614866632
+        ],
+        [
+          77.27383691542438,
+          -0.5994329296546326
+        ],
+        [
+          50.31667216798727,
+          -37.13020181507087
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 4,
+      "height": 3.2,
+      "frontage": 2,
+      "type": "collective",
+      "area": 2044.1028164013042,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1525.640126518665,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1525.640126518665,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1206.46875875548,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1206.46875875548,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1206.46875875548,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1206.46875875548,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 323,
+      "seed": 3680816180,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          112.10781777443277,
+          -140.82555589755214
+        ],
+        [
+          252.9333736719849,
+          -28.71773812311936
+        ],
+        [
+          219.30102833965506,
+          13.529928646146303
+        ],
+        [
+          120.72313921136856,
+          -64.94554379595664
+        ],
+        [
+          75.88001210159547,
+          -8.615321436935801
+        ],
+        [
+          174.45790122988197,
+          69.86015100516714
+        ],
+        [
+          140.82555589755214,
+          112.10781777443277
+        ]
+      ],
+      "road": 6,
+      "height": 4,
+      "frontage": 3,
+      "type": "house",
+      "area": 23327.999999823223,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 21646.68251449465,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 21646.68251449465,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20452.02377115041,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20452.02377115041,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20452.02377115041,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 344,
+      "seed": 2404605917,
+      "ring": [
+        [
+          12.337534765473217,
+          -31.237903664058674
+        ],
+        [
+          2.529708228360935,
+          -35.11154391138991
+        ],
+        [
+          -5.489689369196657,
+          -14.806906529751771
+        ],
+        [
+          -20.20142917486508,
+          -20.617366900748625
+        ],
+        [
+          -24.519566342780706,
+          -9.68410061832809
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 6,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 540.1048454167903,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 341.7335634031333,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 341.7335634031333,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 218.42446840913908,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 218.42446840913908,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 218.42446840913908,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 346,
+      "seed": 3893847178,
+      "ring": [
+        [
+          34.03682613542514,
+          51.187859334970064
+        ],
+        [
+          37.33604346997447,
+          48.99407963294764
+        ],
+        [
+          13.51026517517687,
+          13.162578098468597
+        ],
+        [
+          17.909221621242644,
+          10.237538495772032
+        ],
+        [
+          41.734999916040245,
+          46.069040030251074
+        ],
+        [
+          45.03421725058958,
+          43.875260328228656
+        ],
+        [
+          10.997391115164438,
+          -7.31259900674141
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 10,
+      "height": 3.2,
+      "frontage": 2,
+      "type": "collective",
+      "area": 584.5180107283013,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 138.95805477280373,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 138.95805477280373,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 92.30067547077488,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 92.30067547077488,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 92.30067547077488,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 92.30067547077488,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 347,
+      "seed": 3534872379,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          7.728689268988471,
+          -15.644976868295531
+        ],
+        [
+          40.060633037493176,
+          0.3271494539599402
+        ],
+        [
+          37.742026256796635,
+          5.0206425144486015
+        ],
+        [
+          15.10966561884334,
+          -6.159845911130229
+        ],
+        [
+          12.018189911247953,
+          0.09814483618798242
+        ],
+        [
+          34.65055054920125,
+          11.278633261766814
+        ],
+        [
+          32.33194376850471,
+          15.972126322255471
+        ]
+      ],
+      "road": 20,
+      "height": 4,
+      "frontage": 3,
+      "type": "house",
+      "area": 453.07880185546674,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 199.2273711456146,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 199.2273711456146,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 61.359131692544906,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 61.359131692544906,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 61.359131692544906,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 349,
+      "seed": 703313449,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          6.75848234196055,
+          11.226268308292399
+        ],
+        [
+          -35.80528612581736,
+          36.85067614328833
+        ],
+        [
+          -37.83283082840553,
+          33.48279565080061
+        ],
+        [
+          -8.03819290096099,
+          15.545710166303458
+        ],
+        [
+          -10.741585837745209,
+          11.0552028429865
+        ],
+        [
+          -40.536223765189746,
+          28.99228832748365
+        ],
+        [
+          -42.56376846777791,
+          25.62440783499593
+        ]
+      ],
+      "road": 30,
+      "height": 3.2,
+      "frontage": 5,
+      "type": "house",
+      "area": 468.73036292063625,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 161.0286870902637,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 161.0286870902637,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 63.37588580092415,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 63.37588580092415,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 63.37588580092415,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 63.37588580092415,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 368,
+      "seed": 3160568526,
+      "ring": [
+        [
+          68.85736642578162,
+          -6.126225065692323
+        ],
+        [
+          66.53177240979498,
+          -32.26536908982724
+        ],
+        [
+          21.77448423303693,
+          -28.283322797127227
+        ],
+        [
+          18.286093209056972,
+          -67.4920388333296
+        ],
+        [
+          -5.813985039966596,
+          -65.34786006033728
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 20,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 2766.5325889405576,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2316.1067596379435,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2316.1067596379435,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2030.988971228784,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2030.988971228784,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2030.988971228784,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 369,
+      "seed": 3730035919,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          15.285940839735044,
+          -16.595411106906536
+        ],
+        [
+          30.42296298206343,
+          -2.6527842284982093
+        ],
+        [
+          21.251398478222406,
+          7.3044624356457115
+        ],
+        [
+          49.363011028260836,
+          33.19791235268975
+        ],
+        [
+          43.24863469236682,
+          39.836076795452364
+        ]
+      ],
+      "road": 24,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 809.2630791937991,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 570.0432073396441,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 570.0432073396441,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 392.81649222443957,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 392.81649222443957,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 392.81649222443957,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 392.81649222443957,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 392.81649222443957,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 371,
+      "seed": 2934892900,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -21.611567232204077,
+          -48.54010357648569
+        ],
+        [
+          13.267008805979,
+          -64.06913288366438
+        ],
+        [
+          19.750478975640224,
+          -49.50710181071868
+        ],
+        [
+          -4.664524251087931,
+          -38.636781295693595
+        ],
+        [
+          3.9801026417936995,
+          -19.220739865099315
+        ],
+        [
+          28.395105868521853,
+          -30.0910603801244
+        ],
+        [
+          34.87857603818308,
+          -15.529029307178693
+        ]
+      ],
+      "road": 4,
+      "height": 4,
+      "frontage": 3,
+      "type": "house",
+      "area": 1460.6037752058692,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1029.7580826928533,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1029.7580826928533,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 761.4885942608598,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 761.4885942608598,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 761.4885942608598,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 373,
+      "seed": 2948929482,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -6.768992058652034,
+          -16.08425806479151
+        ],
+        [
+          32.637918781099444,
+          -32.668490017286246
+        ],
+        [
+          34.66861639869505,
+          -27.84321259784879
+        ],
+        [
+          7.083778810869019,
+          -16.234250231102475
+        ],
+        [
+          9.791375634329832,
+          -9.800547005185873
+        ],
+        [
+          37.37621322215587,
+          -21.409509371932188
+        ],
+        [
+          39.406910839751475,
+          -16.584231952494736
+        ]
+      ],
+      "road": 8,
+      "height": 3.2,
+      "frontage": 5,
+      "type": "house",
+      "area": 537.184409665846,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 247.19069159850187,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 247.19069159850187,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 85.45886611675814,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 85.45886611675814,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 85.45886611675814,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 85.45886611675814,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 392,
+      "seed": 2621727113,
+      "ring": [
+        [
+          18.31645518942145,
+          -22.02265258298267
+        ],
+        [
+          15.63907003982385,
+          -24.249459954739567
+        ],
+        [
+          3.733374166699905,
+          -9.934735775800833
+        ],
+        [
+          -0.2827035576964976,
+          -13.274946833436182
+        ],
+        [
+          -6.6934628739940045,
+          -5.567018429392248
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 4,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 152.11926912971103,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 30.69329001924052,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 30.69329001924052,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 8.202181050008221,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 8.202181050008221,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            4,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 8.202181050008221,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 393,
+      "seed": 3900315046,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          57.169778629370796,
+          -37.23918360060198
+        ],
+        [
+          68.58899215728506,
+          -19.708350580357635
+        ],
+        [
+          34.287124979662586,
+          2.6351595800035543
+        ],
+        [
+          55.49423581721766,
+          35.192420903314485
+        ],
+        [
+          32.62632436546934,
+          50.08809434355528
+        ]
+      ],
+      "road": 6,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 2487.88679877657,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2063.362783122677,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2063.362783122677,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1757.8649232015887,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1757.8649232015887,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1757.8649232015887,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1757.8649232015887,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1757.8649232015887,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 397,
+      "seed": 2131536405,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -53.90168572678497,
+          1.2577281093713852
+        ],
+        [
+          -55.70449813080774,
+          -76.00430245346085
+        ],
+        [
+          -39.53399241277225,
+          -76.38162088627227
+        ],
+        [
+          -38.27202372995631,
+          -22.298199492289697
+        ],
+        [
+          -16.71134943924232,
+          -22.801290736038254
+        ],
+        [
+          -17.973318122058263,
+          -76.88471213002082
+        ],
+        [
+          -1.8028124040227724,
+          -77.26203056283224
+        ]
+      ],
+      "road": 24,
+      "height": 3.2,
+      "frontage": 5,
+      "type": "house",
+      "area": 3000.1112192596192,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2377.7997751114744,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2377.7997751114744,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1977.9407041530721,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1977.9407041530721,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1977.9407041530721,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1977.9407041530721,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 416,
+      "seed": 2137537706,
+      "ring": [
+        [
+          -0.9812131375553262,
+          -67.43211414290788
+        ],
+        [
+          -28.01843024784622,
+          -67.03869221080991
+        ],
+        [
+          -27.380641708435256,
+          -23.207818017919795
+        ],
+        [
+          -67.9364673738716,
+          -22.617685119772855
+        ],
+        [
+          -67.59304277572723,
+          0.9835548302449032
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 10,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 2780.933180128559,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2331.68395718556,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 2331.68395718556,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2079.7675976754545,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2079.7675976754545,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 2079.7675976754545,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 417,
+      "seed": 2387667419,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -16.465414846521707,
+          -6.035906432403969
+        ],
+        [
+          -11.355357705277864,
+          -19.975686921429848
+        ],
+        [
+          -1.4761087973648408,
+          -16.354143061987465
+        ],
+        [
+          8.013997322088011,
+          -42.24230682732124
+        ],
+        [
+          14.600163260696695,
+          -39.82794425435965
+        ]
+      ],
+      "road": 20,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 453.7843948442169,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 278.8920730105019,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 278.8920730105019,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 155.12262605415162,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 155.12262605415162,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 155.12262605415162,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 155.12262605415162,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 155.12262605415162,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 421,
+      "seed": 499459302,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          38.95138347243366,
+          34.90516486875962
+        ],
+        [
+          13.969144797042045,
+          62.78335316277817
+        ],
+        [
+          2.2837297553119456,
+          52.311803702150286
+        ],
+        [
+          19.77129682808608,
+          32.79707189633729
+        ],
+        [
+          4.190743439112612,
+          18.835005948833448
+        ],
+        [
+          -13.29682363366152,
+          38.34973775464644
+        ],
+        [
+          -24.982238675391617,
+          27.878188294018553
+        ]
+      ],
+      "road": 6,
+      "height": 3.2,
+      "frontage": 5,
+      "type": "house",
+      "area": 1409.6902770592642,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1009.0179789089088,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1009.0179789089088,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 754.0703940142557,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 754.0703940142557,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 754.0703940142557,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 754.0703940142557,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 441,
+      "seed": 2054869590,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          -40.7094695178136,
+          5.549593913198966
+        ],
+        [
+          -44.56089790702293,
+          -22.702852853699728
+        ],
+        [
+          -20.135216196334763,
+          -26.032609201619106
+        ],
+        [
+          -27.287868919152075,
+          -78.50143891157383
+        ],
+        [
+          -11.004081112026633,
+          -80.72127647685342
+        ]
+      ],
+      "road": 4,
+      "height": 2.8,
+      "frontage": 3,
+      "type": "house",
+      "area": 2041.7850006612643,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1618.2132957758877,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1618.2132957758877,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1287.3388119944866,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1287.3388119944866,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1287.3388119944866,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1287.3388119944866,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 1287.3388119944866,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 474,
+      "seed": 167897161,
+      "ring": [
+        [
+          -7.037087748683762,
+          28.071848579576617
+        ],
+        [
+          6.945367371165675,
+          31.576988732405734
+        ],
+        [
+          11.87132879524431,
+          11.926694726702102
+        ],
+        [
+          30.51460228837689,
+          16.60021493047426
+        ],
+        [
+          25.588640864298256,
+          36.25050893617789
+        ],
+        [
+          39.571095984147696,
+          39.75564908900701
+        ],
+        [
+          46.608183732831456,
+          11.68380050943039
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 24,
+      "height": 2.8,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1001.2304201054503,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 662.2510398075974,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 662.2510398075974,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 473.96570349274407,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 473.96570349274407,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 473.96570349274407,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 473.96570349274407,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 473.96570349274407,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 494,
+      "seed": 1634186229,
+      "ring": [
+        [
+          -24.916995845735503,
+          -26.69769049476165
+        ],
+        [
+          -33.90314862379739,
+          -18.310900203517335
+        ],
+        [
+          -17.707101324069313,
+          -0.95740138192226
+        ],
+        [
+          -31.186330491162146,
+          11.62278405494421
+        ],
+        [
+          -22.46538194515472,
+          20.966975728110786
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 20,
+      "height": 4,
+      "frontage": 2,
+      "type": "collective",
+      "area": 684.5467953203115,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 462.21706415279186,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 462.21706415279186,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 332.99900332261313,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 332.99900332261313,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 332.99900332261313,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 496,
+      "seed": 1544373890,
+      "ring": [
+        [
+          -24.506992164060694,
+          -20.164622947306658
+        ],
+        [
+          -26.776666857629507,
+          -17.406183075873944
+        ],
+        [
+          -9.62177234278702,
+          -3.290947012759282
+        ],
+        [
+          -12.648005267545438,
+          0.3869728158176722
+        ],
+        [
+          -29.802899782387925,
+          -13.728263247296988
+        ],
+        [
+          -32.072574475956735,
+          -10.969823375864275
+        ],
+        [
+          -7.565582311896042,
+          9.194799571442383
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 30,
+      "height": 3.2,
+      "frontage": 0,
+      "type": "collective",
+      "area": 272.0836769542948,
+      "count": 1,
+      "ids": [
+        "garden"
+      ],
+      "reason": "stepped-plate-below-30m2",
+      "issue": null,
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 44.42405348303146,
+          "firstArea": 44.42405348303146,
+          "secondSteppedArea": 29.131356331708957
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 44.42405348303146,
+          "firstArea": 44.42405348303146,
+          "secondSteppedArea": 29.131356331708957
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20.842177840444492,
+          "firstArea": 20.842177840444492,
+          "secondSteppedArea": 10.92525304328592
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20.842177840444492,
+          "firstArea": 20.842177840444492,
+          "secondSteppedArea": 10.92525304328592
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20.842177840444492,
+          "firstArea": 20.842177840444492,
+          "secondSteppedArea": 10.92525304328592
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 20.842177840444492,
+          "firstArea": 20.842177840444492,
+          "secondSteppedArea": 10.92525304328592
+        }
+      ]
+    },
+    {
+      "index": 498,
+      "seed": 83078776,
+      "ring": [
+        [
+          -5.580508006016749,
+          45.68965366522513
+        ],
+        [
+          9.702541166072962,
+          47.556316496292006
+        ],
+        [
+          13.608896770284687,
+          15.573558930634416
+        ],
+        [
+          33.9862956664043,
+          18.062442705390254
+        ],
+        [
+          30.079940062192577,
+          50.04520027104785
+        ],
+        [
+          45.36298923428229,
+          51.91186310211472
+        ],
+        [
+          50.94349724029904,
+          6.2222094368895915
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "road": 6,
+      "height": 2.8,
+      "frontage": 2,
+      "type": "collective",
+      "area": 1700.865961195057,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1235.2134880086232,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 1235.2134880086232,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 963.4594992507627,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 963.4594992507627,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 963.4594992507627,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 963.4594992507627,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 7,
+          "setbacks": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 963.4594992507627,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    },
+    {
+      "index": 499,
+      "seed": 11154113,
+      "ring": [
+        [
+          0,
+          0
+        ],
+        [
+          47.121449493028756,
+          0.7689750271680055
+        ],
+        [
+          46.77309179055903,
+          22.1157279157352
+        ],
+        [
+          32.636656942650404,
+          21.885035407584798
+        ],
+        [
+          32.88050733437922,
+          6.942308385587761
+        ],
+        [
+          14.031927537167709,
+          6.634718374720559
+        ],
+        [
+          13.788077145438901,
+          21.577445396717597
+        ],
+        [
+          -0.3483577024697244,
+          21.346752888567195
+        ]
+      ],
+      "road": 8,
+      "height": 3.2,
+      "frontage": 3,
+      "type": "house",
+      "area": 724.4336278232295,
+      "count": 0,
+      "ids": [],
+      "reason": "unsupported-frontage",
+      "issue": "This edge is re-entrant: the assumed straight road would cross the parcel. Select an outer edge or use a surveyed road model.",
+      "baseChecks": [
+        {
+          "floors": 1,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 431.3174344163999,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 2,
+          "setbacks": [
+            2,
+            2,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "hasBase": true,
+          "baseArea": 431.3174344163999,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 3,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 274.3628411392783,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 4,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 274.3628411392783,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 5,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 274.3628411392783,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        },
+        {
+          "floors": 6,
+          "setbacks": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "hasBase": true,
+          "baseArea": 274.3628411392783,
+          "firstArea": 0,
+          "secondSteppedArea": 0
+        }
+      ]
+    }
+  ]
+}

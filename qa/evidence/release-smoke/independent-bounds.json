@@ -1,0 +1,41 @@
+{
+  "method": "Independent Shapely/GEOS planar differences and half-plane intersections; 6 segments per quadrant.",
+  "unsupportedFrontagesConfirmed": 53,
+  "plateBounds": [
+    {
+      "index": 161,
+      "maxFirstM2": 41.07,
+      "maxSecondM2": 24.03
+    },
+    {
+      "index": 172,
+      "maxFirstM2": 41.93,
+      "maxSecondM2": 23.63
+    },
+    {
+      "index": 188,
+      "maxFirstM2": 45.82,
+      "maxSecondM2": 24.08
+    },
+    {
+      "index": 199,
+      "maxFirstM2": 62.74,
+      "maxSecondM2": 26.18
+    },
+    {
+      "index": 248,
+      "maxFirstM2": 41.66,
+      "maxSecondM2": 26.56
+    },
+    {
+      "index": 319,
+      "maxFirstM2": 19.4,
+      "maxSecondM2": 9.16
+    },
+    {
+      "index": 496,
+      "maxFirstM2": 44.42,
+      "maxSecondM2": 29.13
+    }
+  ]
+}
