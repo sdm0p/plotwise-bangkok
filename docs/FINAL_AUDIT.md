@@ -77,7 +77,7 @@ The geometry regressions are in `src/engine.validation.test.ts`. The browser evi
 
 ## E. Verification
 
-The final full Vitest run passed 47 tests across six files. Oxlint and explicit TypeScript compilation passed. The extended suite generated 500 deterministic inputs, including 400 valid plots and 100 intentionally rejected inputs. Of the 400 evaluated plots, 54 returned zero concepts, 6 returned one and 340 returned two. No invalid candidates or exceptions were observed. The suite checks returned candidates for geometry, area and clearance invariants.
+The final full Vitest run passed 48 tests across seven files. Oxlint and explicit TypeScript compilation passed. The extended suite generated 500 deterministic inputs, including 400 valid plots and 100 intentionally rejected inputs. Of the 400 evaluated plots, 54 returned zero concepts, 6 returned one and 340 returned two. No invalid candidates or exceptions were observed. The suite checks returned candidates for geometry, area and clearance invariants.
 
 A clean isolated npm ci and production build succeeded. The final source was copied into the isolated installation and built again with identical output sizes. A local headless Chromium profile reached cached context in 659 ms. Twelve building-type changes had a median of 42 ms and a nearest-rank 95th percentile of 274 ms, including automation and two animation frames. See [performance.json](../qa/evidence/final/performance.json). The first change was the slowest. These measurements describe the test machine only.
 
@@ -148,4 +148,5 @@ The local production preview was verified at http://127.0.0.1:4173/. Use `npm.cm
 3. **Performance and infrastructure** — The map and worker chunks exceed Vite's warning threshold. WebGL is required for the 3D map. Failure messages remain visible on mobile. Optional raster tiles depend on network availability. Profile on representative laptops and additional hardware configurations.
 4. **Public delivery** — Public release verification is recorded in [RELEASE.md](RELEASE.md). General Machines submission remains separate.
 5. **Personal submission** — The candidate must write the personal material and review raw transcripts for credentials and privacy. See [submission checklist](SUBMISSION_CHECKLIST.md).
+
 

@@ -33,7 +33,7 @@ The scenario test writes actual measurements and per-edge checks to `qa/evidence
 
 Geometry timings in scenarios.json are local elapsed measurements for generation and evaluation. They vary by machine and run. The production build reports a large-chunk warning for the lazy MapView and worker. Browser interaction checks establish functional behavior on the test machine. Representative laptop frame-rate and slow-network profiling remain open.
 
-Final full suite: 47 tests passed across six files. The production Chromium run passed 21/21 checks with zero unexpected errors. An independent Edge review verified pointer hit testing at five viewport sizes. Extended counts are saved in [extended-counts.json](../qa/evidence/final/extended-counts.json).
+Final full suite: 48 tests passed across seven files. The production Chromium run passed 21/21 checks with zero unexpected errors. An independent Edge review verified pointer hit testing at five viewport sizes. Extended counts are saved in [extended-counts.json](../qa/evidence/final/extended-counts.json).
 
 ## Additional browser engines
 
@@ -53,3 +53,4 @@ Both engines passed 21/21 checks with zero unexpected errors in the observed run
 ## Local interaction profiling
 
 With the preview running and BROWSER_EXECUTABLE set to Chromium, run `node qa/performance.mjs`. It measures time to cached context and 12 type changes through two animation frames. Results are saved in [performance.json](../qa/evidence/final/performance.json). These timings include browser automation overhead and do not establish laptop frame-rate guarantees.
+
